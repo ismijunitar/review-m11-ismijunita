@@ -118,24 +118,24 @@ Hasil Colab:
     Tampilan Jumlah Data<br>
     <p><img width="259" height="145" alt="2" src="https://github.com/user-attachments/assets/38e2d380-f45c-452a-b69c-21bae35ba3d4" /></p>
   </li>
+  <li>
+    Hasil Akurasi Random Forest<br>
+    <p><img width="212" height="239" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" /></p>
+  </li>
+    <li>
+    Hasil Akurasi SVM<br>
+    <p><img width="226" height="149" alt="5" src="https://github.com/user-attachments/assets/840a8feb-7212-4b51-83c7-ba19e8e9dc2e" /></p>
+  </li>
+    <li>
+    Hasil Akurasi LightGBM<br>
+    <p><img width="226" height="151" alt="6" src="https://github.com/user-attachments/assets/8c824d0a-bbbb-4735-9ef5-3d174e764c59" /></p>
+  </li>
+    </li>
+    <li>
+    Hasil Test Model<br>
+    <p><img width="257" height="111" alt="7" src="https://github.com/user-attachments/assets/8bbd730a-f513-4c64-bae0-d8de5a872ebc" /></p>
+  </li>
 </ul>
-
-
-
-
-
-- Tampilan Clone dan Alamat Data
-<img width="349" height="274" alt="1" src="https://github.com/user-attachments/assets/fd1f1cbf-df1b-4d4f-8850-0309f29572a6" />
-- Tampilan Jumlah Data
-  <img width="259" height="145" alt="2 " src="https://github.com/user-attachments/assets/38e2d380-f45c-452a-b69c-21bae35ba3d4" />
-- 
-<img width="260" height="81" alt="3 " src="https://github.com/user-attachments/assets/aecf9b99-ddf9-4b99-ab0b-0eafa35f058f" />
-
-<img width="260" height="81" alt="3 " src="https://github.com/user-attachments/assets/a17a2dd6-5acb-45f6-9771-1b01d9fcff43" />
-<img width="212" height="239" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" />
-<img width="226" height="149" alt="5" src="https://github.com/user-attachments/assets/840a8feb-7212-4b51-83c7-ba19e8e9dc2e" />
-<img width="226" height="151" alt="6" src="https://github.com/user-attachments/assets/8c824d0a-bbbb-4735-9ef5-3d174e764c59" />
-<img width="257" height="111" alt="7" src="https://github.com/user-attachments/assets/8bbd730a-f513-4c64-bae0-d8de5a872ebc" />
 
 ## Sumber
 1. Ramadhan, H. S., Akbar, A. S., Sinaga, K. Y., Muthoharoh, L., Satria, A., & Manullang, M. C. T. (2026). Sentiment analysis of AI adoption in Indonesian higher education using machine learning and Transformer-based models. arXiv. https://doi.org/10.48550/arXiv.2604.27439

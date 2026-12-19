@@ -37,6 +37,7 @@ Paper ini menggunakan dua pendekatan klasifikasi sentimen, yaitu Machine Learnin
 - Deep Learning: teks diproses oleh tokenizer DistilBERT menjadi input IDs dan attention mask (panjang maksimal 128) → fine-tuning distilbert-base-uncased (encoder enam lapis dengan kepala klasifikasi biner) → validasi dan pemilihan model terbaik berdasarkan F1-score validasi.
 4. Evaluasi
 - Model diuji menggunakan data uji yang terpisah dengan data latih
+- Model dievaluasi dengan akurasi, presisi, recall, dan F1-score 
 <table>
   <thead>
     <tr>
@@ -87,13 +88,13 @@ Paper ini menggunakan dua pendekatan klasifikasi sentimen, yaitu Machine Learnin
 - Waktu latih dilaporkan (SVM sekitar 0,21 detik, DistilBERT 22,8 menit), sehingga trade-off antara akurasi dan efisiensi terlihat.
 
 ## Keterbatasan 
-- Pada penelitian membagi teks menjadi dua kelas, sehingga opini netral (yang nyata ada dalam persepsi) tidak tercakup. 
+- Pada paper memakai dua kelas sentimen, sehingga opini netral yang nyata ada dalam persepsi belum tercakup 
 - Penelitian ini menggunakan DistilBERT  pada data berbahasa Indonesia. Model tersebut dilatih terutama pada teks bahasa Inggris, sehingga perbandingan dengan model khusus bahasa Indonesia seperti IndoBERT dapat memberi gambaran yang lebih lengkap. Penulis telah menyebut IndoBERT sebagai arah pengembangan selanjutnya.
 
 ## Insight
-- Penggunaan dataset yang seimbang membuat skor menjadi lebih objektif. Dengan komposisi hampir 50:50 (1.158 negatif dan 1.137 positif), akurasi tidak mudah terdongkrak oleh kelas mayoritas. Angka 82-85% dapat dibaca sebagai kemampuan membedakan kelas yang nyata. 
+- Penggunaan dataset yang seimbang membuat skor lebih representatif. Dengan komposisi hampir 50:50 (1.158 negatif dan 1.137 positif), akurasi tidak mudah terdongkrak oleh kelas mayoritas, sehingga angka 82-85% lebih dapat dipercaya sebagai gambaran umum kemampuan model dibandingkan pada data yang timpang.
 - Perbandingan menunjukkan trade-off yang jelas. Dengan menyajikan akurasi bersama waktu latih, paper membantu pembaca menimbang: selisih akurasi sekitar 2,6 poin dengan waktu latih yang jauh lebih besar. Pelajaran praktisnya, pemilihan model sebaiknya mempertimbangkan kebutuhan dan sumber daya, bukan hanya skor tertinggi. 
-- DistilBERT Inggris mencapai 84,78% pada teks Indonesia, yang menunjukkan data mudah atau tokenisasi sub-kata menolong. Namun, model khusus bahasa Indonesia seperti IndoBERT berpotensi memahami kosakata dan ungkapan lokal dengan lebih baik, sehingga perbandingan keduanya akan menjadi langkah lanjutan yang menarik. 
+- DistilBERT, yang dilatih terutama pada teks Inggris, mencapai akurasi 84,78% pada teks Indonesia. Hasil ini mungkin disebabkan oleh datanya relatif mudah dikenali atau tokenisasi sub-kata membantu. Namun, model khusus bahasa Indonesia seperti IndoBERT berpotensi memahami kosakata dan ungkapan lokal dengan lebih baik, sehingga perbandingan keduanya akan menjadi langkah lanjutan yang menarik.  
 - Paper menekankan perbandingan metode, sehingga tema dan alasan di balik opini mahasiswa belum dibahas. Analisis berbasis aspek (ABSA), yang juga disebut penulis sebagai arah pengembangan, dapat menjawab hal ini. Misalnya, kalimat "AI mempermudah tugas tetapi membuat malas" memuat sisi positif dan negatif sekaligus, yang tidak dapat ditangkap oleh satu label sentimen per kalimat.
 
 ## Uji Coba di Google Colab
@@ -142,12 +143,20 @@ Hasil Colab:
     Hasil Akurasi LightGBM<br>
     <p><img width="226" height="151" alt="6" src="https://github.com/user-attachments/assets/8c824d0a-bbbb-4735-9ef5-3d174e764c59" /></p>
   </li>
+   </li>
+    <li>
+    K-Fold Cross-Validation<br>
+    <p><img width="260" height="81" alt="3 " src="https://github.com/user-attachments/assets/8b132299-d9a8-4f44-8f23-4d51a4169c55" /></p>
+  </li>
     </li>
     <li>
     Hasil Test Model<br>
     <p><img width="257" height="111" alt="7" src="https://github.com/user-attachments/assets/8bbd730a-f513-4c64-bae0-d8de5a872ebc" /></p>
   </li>
 </ul>
+
+
+
 
 ## Sumber
 1. Ramadhan, H. S., Akbar, A. S., Sinaga, K. Y., Muthoharoh, L., Satria, A., & Manullang, M. C. T. (2026). Sentiment analysis of AI adoption in Indonesian higher education using machine learning and Transformer-based models. arXiv. https://doi.org/10.48550/arXiv.2604.27439

@@ -88,6 +88,8 @@ Paper ini menggunakan dua pendekatan klasifikasi sentimen, yaitu Machine Learnin
 Uji coba yang saya lakukan untuk Model Machine Learning yang terdapat pada notebook repositori, yaitu TF-IDF dengan Random Forest, SVM (LinearSVC), dan LightGBM. 
 Data berjumlah 1.150 opini setelah 3 label kosong dibuang, dengan tiga kelas (positif, netral, negatif). Data dibagi 80:20 secara stratifikasi sehingga data uji berjumlah 230. 
 Langkah yang dijalankan 
+1. Membuka Notebook Github di Colab : https://colab.research.google.com/github/Happy-Syahrul-Ramadhan/Sentiment-Analysis-of-AI-Transformation-in-Indonesian-Higher-Education/blob/main/notebook/sentiment_analisis_about_AI_in_Academic.ipynb#scrollTo=3s6SsH0wQXCk
+2. Muncul Error karena datanya tidak ada. Langka yang dilakukan sebagai berikut: 
 <ol type="a">
   <li>
     <strong>Melakukan Clone Repository</strong>

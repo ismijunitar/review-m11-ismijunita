@@ -1,7 +1,19 @@
 # Review Paper dan GitHub: Sentiment Analysis of AI Adoption in Indonesian Higher Education Using Machine Learning and Transformer-Based Models (Happy-Syahrul-Ramadhan)
-Nama : Ismi Junita Rahmawati
-NPM  : 1052600024
-Mata Kuliah  : Implementasi AI – Pertemuan 11 
+<table>
+  <tr>
+    <td><strong>Nama</strong></td>
+    <td>Ismi Junita Rahmawati</td>
+  </tr>
+  <tr>
+    <td><strong>NPM</strong></td>
+    <td>1052600024</td>
+  </tr>
+  <tr>
+    <td><strong>Mata Kuliah</strong></td>
+    <td>Implementasi AI – Pertemuan 11 </td>
+  </tr>
+</table>
+
 
 ## Permasalahan
 - Penggunaan AI di perguruan tinggi memunculkan beragam pendapat: ada yang mendukung, ada pula yang mengkhawatirkan risiko penyalahgunaan, ketergantungan berlebih, dan penurunan kemampuan berpikir kritis. Paper ini menganalisis sentimen opini mahasiswa Indonesia terhadap penggunaan AI di perguruan tinggi, dengan membandingkan dua pendekatan: machine learning klasik (TF-IDF dengan LightGBM, Random Forest, dan SVM) dan model deep learning berbasis Transformer (DistilBERT). Tujuannya melihat metode mana yang paling cocok untuk mengklasifikasikan sentimen tersebut. 

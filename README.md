@@ -109,6 +109,21 @@ df.head()</code></pre>
 </ol>
 
 Hasil Colab: 
+<ul>
+  <li>
+    Tampilan Clone dan Alamat Data<br>
+    <p><img width="349" height="274" alt="1" src="https://github.com/user-attachments/assets/fd1f1cbf-df1b-4d4f-8850-0309f29572a6" /></p>
+  </li>
+  <li>
+    Tampilan Jumlah Data<br>
+    <p><img width="259" height="145" alt="2" src="https://github.com/user-attachments/assets/38e2d380-f45c-452a-b69c-21bae35ba3d4" /></p>
+  </li>
+</ul>
+
+
+
+
+
 - Tampilan Clone dan Alamat Data
 <img width="349" height="274" alt="1" src="https://github.com/user-attachments/assets/fd1f1cbf-df1b-4d4f-8850-0309f29572a6" />
 - Tampilan Jumlah Data

@@ -98,7 +98,7 @@ Paper ini menggunakan dua pendekatan klasifikasi sentimen, yaitu Machine Learnin
 - Paper menekankan perbandingan metode, sehingga tema dan alasan di balik opini mahasiswa belum dibahas. Analisis berbasis aspek (ABSA), yang juga disebut penulis sebagai arah pengembangan, dapat menjawab hal ini. Misalnya, kalimat "AI mempermudah tugas tetapi membuat malas" memuat sisi positif dan negatif sekaligus, yang tidak dapat ditangkap oleh satu label sentimen per kalimat.
 
 ## Uji Coba di Google Colab
-Uji coba yang saya lakukan untuk Model Machine Learning yang terdapat pada notebook repositori, yaitu TF-IDF dengan Random Forest, SVM (LinearSVC), dan LightGBM. 
+Uji coba yang saya lakukan untuk Model Machine Learning yang terdapat pada notebook repositori, yaitu TF-IDF dengan Random Forest, SVM, dan LightGBM. 
 Data berjumlah 1.150 opini setelah 3 label kosong dibuang, dengan tiga kelas (positif, netral, negatif). Data dibagi 80:20 secara stratifikasi sehingga data uji berjumlah 230. 
 Langkah yang dijalankan 
 1. Membuka Notebook Github di Colab : https://colab.research.google.com/github/Happy-Syahrul-Ramadhan/Sentiment-Analysis-of-AI-Transformation-in-Indonesian-Higher-Education/blob/main/notebook/sentiment_analisis_about_AI_in_Academic.ipynb#scrollTo=3s6SsH0wQXCk

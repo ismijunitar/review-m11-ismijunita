@@ -133,25 +133,25 @@ Hasil Colab:
   </li>
   <li>
     Hasil Akurasi Random Forest<br>
-    <p><img width="450" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" /></p>
+    <p><img width="400" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" /></p>
   </li>
     <li>
     Hasil Akurasi SVM<br>
-    <p><img width="226" height="149" alt="5" src="https://github.com/user-attachments/assets/840a8feb-7212-4b51-83c7-ba19e8e9dc2e" /></p>
+    <p><img width="400" alt="5" src="https://github.com/user-attachments/assets/840a8feb-7212-4b51-83c7-ba19e8e9dc2e" /></p>
   </li>
     <li>
     Hasil Akurasi LightGBM<br>
-    <p><img width="226" height="151" alt="6" src="https://github.com/user-attachments/assets/8c824d0a-bbbb-4735-9ef5-3d174e764c59" /></p>
+    <p><img width="350" alt="6" src="https://github.com/user-attachments/assets/8c824d0a-bbbb-4735-9ef5-3d174e764c59" /></p>
   </li>
    </li>
     <li>
     K-Fold Cross-Validation<br>
-    <p><img width="260" height="81" alt="3 " src="https://github.com/user-attachments/assets/8b132299-d9a8-4f44-8f23-4d51a4169c55" /></p>
+    <p><img width="350" alt="3 " src="https://github.com/user-attachments/assets/8b132299-d9a8-4f44-8f23-4d51a4169c55" /></p>
   </li>
     </li>
     <li>
     Hasil Test Model<br>
-    <p><img width="257" height="111" alt="7" src="https://github.com/user-attachments/assets/8bbd730a-f513-4c64-bae0-d8de5a872ebc" /></p>
+    <p><img width="350" alt="7" src="https://github.com/user-attachments/assets/8bbd730a-f513-4c64-bae0-d8de5a872ebc" /></p>
   </li>
 </ul>
 

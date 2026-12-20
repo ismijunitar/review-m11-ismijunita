@@ -125,15 +125,15 @@ Hasil Colab:
 <ul>
   <li>
     Tampilan Clone dan Alamat Data<br>
-    <p><img width="450" height="274" alt="1" src="https://github.com/user-attachments/assets/fd1f1cbf-df1b-4d4f-8850-0309f29572a6" /></p>
+    <p><img width="450" alt="1" src="https://github.com/user-attachments/assets/fd1f1cbf-df1b-4d4f-8850-0309f29572a6" /></p>
   </li>
   <li>
     Tampilan Jumlah Data<br>
-    <p><img width="450" height="145" alt="2" src="https://github.com/user-attachments/assets/38e2d380-f45c-452a-b69c-21bae35ba3d4" /></p>
+    <p><img width="450" alt="2" src="https://github.com/user-attachments/assets/38e2d380-f45c-452a-b69c-21bae35ba3d4" /></p>
   </li>
   <li>
     Hasil Akurasi Random Forest<br>
-    <p><img width="212" height="239" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" /></p>
+    <p><img width="450" alt="4" src="https://github.com/user-attachments/assets/b32e5b0e-64a4-459d-883a-62f808fe976d" /></p>
   </li>
     <li>
     Hasil Akurasi SVM<br>
